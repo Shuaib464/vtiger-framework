@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  
+  	<groups>
+  		<run>
+  			<include name="negative"></include>
+  		</run>
+  	</groups>
+    <classes>
+      <class name="testScripts.documents.CreateDocumentWithoutMandatoryFieldsTest"/>
+      <class name="testScripts.documents.EditDocumentTest"/>
+      <class name="testScripts.documents.CreateDocumentWithAllFieldsTest"/>
+      <class name="testScripts.documents.DeleteDocumentTest"/>
+      <class name="testScripts.documents.CreateDocumentWithMandatoryFieldsTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

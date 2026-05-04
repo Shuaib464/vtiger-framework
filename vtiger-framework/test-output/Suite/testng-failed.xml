@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test1(failed)">
+    <groups>
+      <run>
+        <include name="positive"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="testScripts.opportunities.CreateOpportunityWithMandatoryFieldsTest">
+        <methods>
+          <include name="createOpportunityWithMandatoryFields"/>
+        </methods>
+      </class> <!-- testScripts.opportunities.CreateOpportunityWithMandatoryFieldsTest -->
+      <class name="testScripts.documents.CreateDocumentWithAllFieldsTest">
+        <methods>
+          <include name="createDocumentWithMandatoryFieldsTest"/>
+        </methods>
+      </class> <!-- testScripts.documents.CreateDocumentWithAllFieldsTest -->
+    </classes>
+  </test> <!-- Test1(failed) -->
+</suite> <!-- Failed suite [Suite] -->
