@@ -81,7 +81,7 @@ public class BaseClass {
 		hp.getSignOutLink().click();
 	}
 	
-	@AfterClass
+	@AfterClass(alwaysRun = true)
 	public void closeBrowser() {
 		driver.quit();
 	}

@@ -40,8 +40,15 @@ public class FileUtility {
 		workbook = WorkbookFactory.create(fis);
 	}
 	
+	public void getExcelFile() throws EncryptedDocumentException, IOException {
+		String filePath = getDataFromPropertiesFile("excelFile");
+		FileInputStream fis = new FileInputStream(filePath);
+		workbook = WorkbookFactory.create(fis);
+	}
+	
 	// return cell data in String 
-	public String getData(String sheetName, int rowNum, int cellNum) {
+	public String getData(String sheetName, int rowNum, int cellNum) throws EncryptedDocumentException, IOException {
+		getExcelFile();
 		Sheet sheet = workbook.getSheet(sheetName);
 		Row row = sheet.getRow(rowNum);
 		Cell cell = row.getCell(cellNum);
@@ -106,6 +113,7 @@ public class FileUtility {
 				
 	}
 	
+	/**
 	public double getNumericDataFromExcelFile(String sheetName, int rowNum, int cellNum) throws EncryptedDocumentException, IOException {
 		// Get the Java Representation Object of Excel file
 				FileInputStream fis = new FileInputStream("./src/test/resources/testdata/TestScriptData.xlsx");
@@ -130,7 +138,7 @@ public class FileUtility {
 				return data;
 				
 	}
-	
+	**/
 	public void setDataIntoExcelFile(String sheetName, int rowNum, int cellNum, String data) throws EncryptedDocumentException, IOException {
 		// Get the Java Representation Object of Excel file
 				FileInputStream fis = new FileInputStream("./src/test/resources/testdata/TestScriptData.xlsx");

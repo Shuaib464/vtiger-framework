@@ -26,6 +26,13 @@ public class OrganizationPage {
 	@FindBy(id = "dtlview_Organization Name")
 	private WebElement actualOrgName;
 	
+	@FindBy(xpath = "//span[contains(text(), 'Organization Information')]")
+	private WebElement organizationInfoHeader;
+	
+	public WebElement getOrganizationInfoHeader() {
+		return organizationInfoHeader;
+	}
+	
 	public WebElement getActualOrgName() {
 		return actualOrgName;
 	}

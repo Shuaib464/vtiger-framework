@@ -19,6 +19,9 @@ public class HomePage {
 	@FindBy(linkText = "Documents")
 	private WebElement docsLink;
 	
+	@FindBy(linkText = "Contacts")
+	private WebElement contactLink;
+	
 	@FindBy(css = "img[src='themes/softed/images/user.PNG']")
 	private WebElement profilePic;
 	
@@ -32,6 +35,10 @@ public class HomePage {
 	
 	public WebElement getHomeLink() {
 		return homeLink;
+	}
+	
+	public WebElement getContactLink() {
+		return contactLink;
 	}
 	
 	public WebElement getOrgLink() {
@@ -65,5 +72,9 @@ public class HomePage {
 	
 	public void clickOpportunitiesLink() {
 		oppLink.click();
+	}
+	
+	public void clickContactsLink() {
+		contactLink.click();
 	}
 }

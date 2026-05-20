@@ -21,6 +21,9 @@ public class NavigationSteps {
 		case "organizations":
 			hp.clickOrganizationsLink();
 			break;
+		case "contacts":
+			hp.clickContactsLink();
+			break;
 		}
 
 	}
